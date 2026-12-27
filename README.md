@@ -7,7 +7,7 @@ i also like to build hardware projects and websites! most of my projects are her
 #### below are my recent public contributions
 
 
-- [`fallen-badge`](https://github.com/sophiayduan/fallen-badge) - _""_ **(2 weeks ago)**
+- [`fallen-badge`](https://github.com/sophiayduan/fallen-badge) - _""_ **(3 weeks ago)**
 - [`fallen`](https://github.com/hackclub/fallen) - _"fall fall fallen"_ **(3 weeks ago)**
 - [`floorp`](https://github.com/sophiayduan/floorp) - _"my floorp rice "_ **(1 month ago)**
 - [`Cortis-game`](https://github.com/havenhacker777/Cortis-game) - _"hack club haven cortis game"_ **(1 month ago)**
